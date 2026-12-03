@@ -14,16 +14,19 @@ const posts = [
     category: "year",
     label: "1st Year",
     date: "2023-06-01",
-    summary: "TODO: One or two sentences about your first year.",
+    summary: "Isang maikling pangungusap tungkol sa taon na iyon.",
     body: `
       <h2>Subjects</h2>
-      <p>TODO: List your main subjects (e.g. Intro to Programming, Discrete Math) and what each one taught you.</p>
+      <p>Dito ang sulat mo tungkol sa subjects.</p>
+  
       <h2>Projects</h2>
-      <p>TODO: Describe one project. What did you build, with what language, and what did it do?</p>
+      <p>Dito ang project mo.</p>
+  
       <h2>Challenges</h2>
-      <p>TODO: What was hardest? Be specific (a bug, a concept, time management).</p>
+      <p>Dito ang pinakamahirap na naranasan mo.</p>
+  
       <h2>Lessons learned</h2>
-      <p>TODO: What would you tell a new 1st-year student?</p>`
+      <p>Dito ang mga natutunan mo.</p>`
   },
   {
     id: "year-2",
