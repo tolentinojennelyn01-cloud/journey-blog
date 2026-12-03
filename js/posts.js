@@ -10,23 +10,24 @@
 const posts = [
   {
     id: "year-1",
-    title: "1st Year: Learning to Think Like a Programmer",
+    title: "Learning to Think Like a Programmer",
     category: "year",
     label: "1st Year",
     date: "2023-06-01",
-    summary: "Isang maikling pangungusap tungkol sa taon na iyon.",
+    summary: "I started 1st year with no coding background from my TVL strand, and learned to keep going even when I felt lost.",
     body: `
       <h2>Subjects</h2>
-      <p>Dito ang sulat mo tungkol sa subjects.</p>
-  
+      <p>Coming from the TVL strand in senior high school, I had no real background in coding, so almost everything in 1st year was new to me. Some subjects were hard, but I managed to get through them.</p>
+      <p>My favorite was <strong>PL101</strong>. It worked for me because of how Sir Noel taught it. He explained each concept through real-life scenarios, which made the ideas easier to picture and understand.</p>
+
       <h2>Projects</h2>
-      <p>Dito ang project mo.</p>
-  
+      <p>I don't remember a big project from this year. What I remember instead are the hours in the computer lab, where I was learning to write code for the first time.</p>
+
       <h2>Challenges</h2>
-      <p>Dito ang pinakamahirap na naranasan mo.</p>
-  
+      <p>The hardest part was the actual coding in the computer lab. Every subject used a different programming language, so I had to keep switching from one to another. Honestly, I often felt like I was floating, unsure which rules belonged to which language.</p>
+
       <h2>Lessons learned</h2>
-      <p>Dito ang mga natutunan mo.</p>`
+      <p>I learned a lot in 1st year, and I'm still learning more. Understanding the idea first, the way real-life scenarios helped me in PL101, makes the code easier to follow. I also learned that starting with no background is okay, and that feeling lost at the beginning doesn't mean I can't do it.</p>`
   },
   {
     id: "year-2",
