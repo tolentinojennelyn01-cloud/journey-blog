@@ -35,9 +35,10 @@ const PROFILE = {
   location: "Philippines",
   bio: "A Computer Science student who learned, one semester at a time, that growth doesn't have to be loud. This blog is my way of looking back at how far I've come.",
   interests: ["Music", "Creative things"],
-  links: git add .
+  links: [
     { label: "GitHub", url: "https://github.com/tolentinojennelyn01-cloud" },
     { label: "Email", url: "mailto:you@example.com" }
+  ]
 };
 
 (function () {
