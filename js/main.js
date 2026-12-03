@@ -30,15 +30,14 @@ const PROFILE = {
   name: "Jennelyn A. Tolentino",
   photo: "images/profile.jpg",
   tagline: "BS Computer Science student",
-  school: "AISAT SHS & College - Dasmariñas ",
-  year/sectiion: "4th Year / BC7DB",
+  school: "AISAT SHS &amp; College - Dasmariñas",
+  year: "4th Year / BC7DB",
   location: "Philippines",
   bio: "A Computer Science student who learned, one semester at a time, that growth doesn't have to be loud. This blog is my way of looking back at how far I've come.",
   interests: ["Music", "Creative things"],
-  links: [
+  links: git add .
     { label: "GitHub", url: "https://github.com/tolentinojennelyn01-cloud" },
     { label: "Email", url: "mailto:you@example.com" }
-  ]
 };
 
 (function () {
