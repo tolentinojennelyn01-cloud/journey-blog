@@ -1,6 +1,6 @@
 // Contact form: validate fields, then open the visitor's email app with the message filled in.
 // TODO: change MY_EMAIL to your real address.
-const MY_EMAIL = "you@example.com";
+const MY_EMAIL = "tolentinojennelyn01@gmail.com";
 
 const form = document.getElementById("contactForm");
 const statusEl = document.getElementById("formStatus");

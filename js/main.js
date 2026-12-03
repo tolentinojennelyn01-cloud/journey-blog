@@ -37,7 +37,7 @@ const PROFILE = {
   interests: ["Music", "Creative things"],
   links: [
     { label: "GitHub", url: "https://github.com/tolentinojennelyn01-cloud" },
-    { label: "Email", url: "mailto:you@example.com" }
+    { label: "Email", url: "mailto:tolentinojennelyn01@gmail.com" }
   ]
 };
 
