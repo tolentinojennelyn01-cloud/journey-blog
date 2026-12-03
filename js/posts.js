@@ -13,7 +13,7 @@ const posts = [
     title: "Learning to Think Like a Programmer",
     category: "year",
     label: "1st Year",
-    date: "2023-06-01",
+    date: "2024-09-04",
     summary: "I started 1st year with no coding background from my TVL strand, and learned to keep going even when I felt lost.",
     body: `
       <h2>Subjects</h2>
@@ -31,29 +31,44 @@ const posts = [
   },
   {
     id: "year-2",
-    title: "2nd Year: Data Structures and Late Nights",
+    title: "Feeling the Pressure, Learning Anyway",
     category: "year",
     label: "2nd Year",
-    date: "2024-06-01",
-    summary: "TODO: One or two sentences about your second year.",
+    date: "2025-06-11",
+    summary: "2nd year was the year I felt the most pressure, but I found small wins in group projects and in the basics of HTML.",
     body: `
-      <h2>Subjects</h2><p>TODO</p>
-      <h2>Projects</h2><p>TODO</p>
-      <h2>Challenges</h2><p>TODO</p>
-      <h2>Lessons learned</h2><p>TODO</p>`
+      <h2>Subjects</h2>
+      <p>In 2nd year, my subjects introduced me to several programming languages, including Visual Basic, JavaScript, and Python. This was also the year I felt the most pressure, because I wasn't sure I could keep up with my classmates.</p>
+
+      <h2>Projects</h2>
+      <p>The project I remember best is the motherboard we built out of recycled materials. Many of us worked on it together, and that made it fun instead of stressful. It was a welcome change from the pressure I felt in my coding subjects.</p>
+
+      <h2>Challenges</h2>
+      <p>The most challenging part was exploring so many different languages, such as Visual Basic, JavaScript, and Python. On top of that, I kept wondering if I could keep up with my classmates. The pressure was heavy, and there were times I doubted myself.</p>
+
+      <h2>Lessons learned</h2>
+      <p>What stayed with me from this year are the basics of HTML. It may not be much, but it showed me that something was sticking in my head, and that small progress still counts. I'm also learning that I don't have to compare myself to my classmates, because I'm moving at my own pace.</p>`
   },
   {
     id: "year-3",
     title: "3rd Year: Building Real Systems",
     category: "year",
     label: "3rd Year",
-    date: "2025-06-01",
-    summary: "TODO: One or two sentences about your third year.",
+    date: "2026-08-01",
+    summary: "3rd year nearly made me give up, but building my own system showed me I could keep going, errors and all.",
     body: `
-      <h2>Subjects</h2><p>TODO</p>
-      <h2>Projects</h2><p>TODO</p>
-      <h2>Challenges</h2><p>TODO</p>
-      <h2>Lessons learned</h2><p>TODO</p>`
+      <h2>Subjects</h2>
+      <p>Third year was the year I almost gave up. Some of the things I had to study were things I never expected to learn, and I had no choice but to face them. It was hard, but I'm still here, and I never gave up.</p>
+      <p>My favorite subject was <strong>CC106</strong>. Our class and our professor got along really well, and I could see how much effort went into delivering each discussion so that all of us would learn something.</p>
+
+      <h2>Projects</h2>
+      <p>For our project, we built our own system. That's when I realized how truly hard it is, because I didn't know how far my own learning could take me. My system still had errors, but our proctor still considered my work, and that made me really happy.</p>
+
+      <h2>Challenges</h2>
+      <p>The hardest part was facing topics I never expected to study, with no choice but to learn them. While building my system, I also couldn't tell how much I really knew, and every error made me doubt myself a little more.</p>
+
+      <h2>Lessons learned</h2>
+      <p>I learned how to build a system with the guidance of AI, which helped me understand more along the way. Most of all, I learned that even when I wanted to give up, I could keep going, and that a system with errors can still be something to be proud of.</p>`
   },
   {
     id: "year-4",
