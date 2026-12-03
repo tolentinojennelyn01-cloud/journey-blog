@@ -55,6 +55,10 @@ a {
   text-underline-offset: 3px;
 }
 a:hover { background: var(--accent-soft); }
+/* no underline on contact chips and footer */
+.tags a, .site-footer a, .site-footer p { text-decoration: none; }
+.tags li { transition: background 0.15s; }
+.tags li:hover { background: var(--accent-soft); }
 img { max-width: 100%; height: auto; }
 
 .container {
