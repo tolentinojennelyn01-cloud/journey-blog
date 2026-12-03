@@ -3,8 +3,8 @@
 A responsive blog about my journey as a Computer Science student, from 1st year to OJT.
 Built for SE101 (Software Engineering 1) with plain HTML, CSS, and JavaScript. No frameworks, builders, or templates.
 
-**Live site:** TODO: paste your Vercel/Netlify URL
-**Repository:** TODO: paste your GitHub URL
+**Live site:** https://journey-blog-plum.vercel.app
+**Repository:** https://github.com/tolentinojennelyn01-cloud/journey-blog
 
 ## Features
 
