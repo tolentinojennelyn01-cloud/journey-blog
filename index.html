@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My journey as a Computer Science student, from 1st year to OJT.">
+  <title>Journey Blog | From 1st Year to OJT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Journey<span>Blog</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="index.html#posts">Posts</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">A Computer Science student's story</p>
+        <h1>From first "Hello, World" to my OJT</h1>
+        <p class="lead">Four years of subjects, projects, late nights, and lessons, written down as I went.</p>
+        <a class="btn" href="#posts">Start reading</a>
+      </div>
+    </section>
+
+    <section class="container" id="posts">
+      <h2>All posts</h2>
+      <div class="controls">
+        <input type="search" id="search" placeholder="Search posts..." aria-label="Search posts">
+        <div class="filters" id="filters" role="group" aria-label="Filter posts">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="year">Year posts</button>
+          <button class="chip" data-filter="ojt">OJT</button>
+          <button class="chip" data-filter="reflection">Reflection</button>
+        </div>
+      </div>
+      <p id="count" class="muted" aria-live="polite"></p>
+      <div class="grid" id="postGrid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Your Name. Built with plain HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/posts.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

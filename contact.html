@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Journey Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Journey<span>Blog</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#posts">Posts</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container article">
+    <h1>Contact</h1>
+    <p>Questions, feedback, or just want to say hi? Send me a message.</p>
+
+    <form id="contactForm" novalidate>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required>
+      <small class="error" id="nameErr"></small>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <small class="error" id="emailErr"></small>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+      <small class="error" id="messageErr"></small>
+
+      <button class="btn" type="submit">Send message</button>
+      <p id="formStatus" class="muted" aria-live="polite"></p>
+    </form>
+
+    <h2>Find me online</h2>
+    <ul class="tags">
+      <!-- TODO: replace with your real links -->
+      <li><a href="https://github.com/your-username">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/your-username">LinkedIn</a></li>
+      <li><a href="mailto:you@example.com">you@example.com</a></li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Your Name. Built with plain HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
