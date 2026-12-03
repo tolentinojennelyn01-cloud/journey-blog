@@ -51,7 +51,7 @@ const posts = [
   },
   {
     id: "year-3",
-    title: "3rd Year: Building Real Systems",
+    title: "Building Real Systems",
     category: "year",
     label: "3rd Year",
     date: "2026-08-01",
@@ -72,16 +72,26 @@ const posts = [
   },
   {
     id: "year-4",
-    title: "4th Year: Capstone and Getting Ready",
+    title: "Capstone and Getting Ready",
     category: "year",
     label: "4th Year",
-    date: "2026-06-01",
-    summary: "TODO: One or two sentences about your fourth year.",
+    date: "2027-06-01",
+    summary: "4th year turned out to be fun because of my friends, and I'm making the most of every day I can still be a student.",
     body: `
-      <h2>Subjects</h2><p>TODO</p>
-      <h2>Projects</h2><p>TODO</p>
-      <h2>Challenges</h2><p>TODO</p>
-      <h2>Lessons learned</h2><p>TODO</p>`
+      <h2>Subjects</h2>
+      <p>My favorite subjects this year are <strong>HCI102</strong> and <strong>SE</strong>. They're not easy, but I'm learning something from them, and that makes the effort worth it.</p>
+      <p>After my OJT, thesis was added to the list. It feels like the finish line is getting closer, and I can sense that the hardest part is almost over.</p>
+
+      <h2>Projects</h2>
+      <p>One of my projects this year is this blog, my project for SE. It pushed me to learn many new things and helped me enhance the knowledge I already have.</p>
+      <p>The other big one is our thesis, which I'm working on with my group.</p>
+
+      <h2>Challenges</h2>
+      <p>The most challenging part is the thesis. There is a lot of paperwork, many revisions, and a lot of errors to fix. Still, it feels lighter because all of my thesis mates are reliable, and I'm very thankful for that.</p>
+
+      <h2>Lessons learned</h2>
+      <p>Fourth year taught me that even the hard days can be fun when your friends are there to help each other. People say that studying is one of the happiest journeys in life, and that you'll miss being a student once you've graduated. That's why I try to make the most of every day I can still go to school.</p>
+      <p>I've learned a lot, but what I'll treasure most will become some of my core memories. Being a student only happens once in a lifetime, and I'm proud of it.</p>`
   },
   {
     id: "ojt-1",
