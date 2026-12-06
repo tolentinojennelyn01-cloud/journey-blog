@@ -99,11 +99,17 @@ const posts = [
     category: "ojt",
     label: "OJT",
     date: "2026-07-01",
-    summary: "TODO: Your first impressions of the workplace.",
+    summary: "My first week as a web developer at Helpline was clean, organized, and full of learning, starting with Laravel and PHP.",
     body: `
-      <h2>The company and my role</h2><p>TODO</p>
-      <h2>What I did this week</h2><p>TODO</p>
-      <h2>What surprised me</h2><p>TODO</p>`
+      <h2>The company and my role</h2>
+      <p>My first impression of the company was good. The workplace was clean and organized, and the people knew how to communicate well. That made it easier for me to feel comfortable on my first days.</p>
+      <p>I did my OJT at <strong>Helpline</strong> as a web developer. The company has been a big help in building my knowledge and experience, and I'm grateful for the chance to learn in a real work setting.</p>
+
+      <h2>What I did this week</h2>
+      <p>For the first week, we were given time to familiarize ourselves with the programming languages the company uses, which are <strong>Laravel</strong> and <strong>PHP</strong>. We were given one full week to study how their system actually runs with Laravel.</p>
+
+      <h2>What surprised me</h2>
+      <p>I was surprised when I slowly started to understand how to code. I used AI to help me, but only to ask questions when I was stuck. I'm happy, because even though I was mostly watching YouTube tutorials, I still learned something.</p>`
   },
   {
     id: "ojt-2",
