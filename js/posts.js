@@ -117,11 +117,17 @@ const posts = [
     category: "ojt",
     label: "OJT",
     date: "2026-08-15",
-    summary: "TODO: What you learned working with a real team.",
+    summary: "I learned how important systems are to a company, and how much I can grow by learning step by step.",
     body: `
-      <h2>Tools and workflow</h2><p>TODO (e.g. Git flow, code review, Jira, standups)</p>
-      <h2>A task I'm proud of</h2><p>TODO</p>
-      <h2>A mistake I learned from</h2><p>TODO</p>`
+      <h2>Tools and workflow</h2>
+      <p>The tools we used to build our system were <strong>Visual Studio Code</strong>, <strong>Laravel</strong>, and <strong>PHP</strong>. To me, the way the team writes code is very organized.</p>
+      <p>This experience taught me how important systems are for companies, because they make work easier and faster. It meant a lot to me, because I finally saw how a system is really built inside a company.</p>
+
+      <h2>A task I'm proud of</h2>
+      <p>I'm really proud that I'm learning how to code, even if it's only little by little. It's not easy, but I'm managing.</p>
+
+      <h2>A mistake I learned from</h2>
+      <p>The lesson I learned from my mistakes at the company is that not being able to do something yet is not a reason to give up. There will be times when we make mistakes, and that's life. What matters is that I didn't give up, even when I didn't know how to start at the beginning.</p>`
   },
   {
     id: "ojt-3",
@@ -129,11 +135,19 @@ const posts = [
     category: "ojt",
     label: "OJT",
     date: "2026-10-01",
-    summary: "TODO: How OJT compared with what school prepared you for.",
+    summary: "I learned more during my OJT than I did in school, because school gave me the foundation and the company showed me how to actually use it.",
     body: `
-      <h2>What school prepared me for</h2><p>TODO</p>
-      <h2>What school didn't</h2><p>TODO</p>
-      <h2>Skills I gained</h2><p>TODO</p>`
+      <h2>What school prepared me for</h2>
+      <p>If I compare school and OJT, I can honestly say I learned more during my OJT. That doesn't mean school wasn't useful. School prepared me to widen my knowledge further. It gave me the basic ideas and the way of thinking that I needed, so I wasn't starting from zero when I entered the company.</p>
+
+      <h2>What school didn't</h2>
+      <p>Coding in a computer lab only happened in 1st year. After that, there were no more comlab sessions where we wrote code, and most of our subjects became discussion-based. Because of that, I didn't get much hands-on practice, and I felt the gap when I started working on real systems at the company.</p>
+      <p>At the start of my OJT, a lot of things were new to me, and I had to learn them on the spot instead of relying only on what I studied in class.</p>
+
+      <h2>Skills I gained</h2>
+      <p>The skills I gained are the things I was actually able to finish inside the company. Each task I completed taught me something I couldn't have learned just by listening to a lecture.</p>
+      <p>I also picked up a lot from watching random videos on YouTube. Even though it wasn't a formal way of studying, it gave me a background to work with, and that helped me understand what I was doing instead of just guessing.</p>
+      <p>More than any single technical skill, OJT taught me how to learn on my own, how to look for answers when I'm stuck, and how to keep going even when I don't know everything yet.</p>`
   },
   {
     id: "reflection",
@@ -141,10 +155,18 @@ const posts = [
     category: "reflection",
     label: "Reflection",
     date: "2026-11-15",
-    summary: "TODO: The big picture of your four-plus years.",
+    summary: "I never thought I'd come this far. It wasn't easy, but I'm still here with my friends, and I'm proud that the finish line is close.",
     body: `
-      <h2>How I've changed</h2><p>TODO</p>
-      <h2>My proudest moment</h2><p>TODO</p>
-      <h2>What's next</h2><p>TODO</p>`
+      <h2>How I've changed</h2>
+      <p>I've changed in the way the world taught me, and in the way time prepared me for moments like this. When I look back, I'm far from who I was before. I started 1st year with no coding background and often felt lost, and now I've learned so many things that I once thought were out of reach.</p>
+      <p>I never expected that I had already come this far. I know there's still a long way to go, but I can honestly say that I've already gone a long way.</p>
+
+      <h2>My proudest moment</h2>
+      <p>My proudest moment is right now. Everything I struggled through, all the hard work I thought I could never handle before I entered the world of computer science, is almost behind me. It wasn't easy, but I'm still here, and I'm still here with my friends.</p>
+      <p>I'm proud of myself because I made it this far, and I know I can keep going. It's our last semester, and the end is close. Thank God for everything.</p>
+
+      <h2>What's next</h2>
+      <p>This journey gave me many experiences that I'll carry as I step into the modern world and into the real fight of life. It taught me to keep going even when I feel lost, to stop comparing myself to others, and to keep learning even when nobody is teaching me.</p>
+      <p>What's next for me is finishing my last semester and our thesis, and then taking everything I've learned into the next chapter. I don't know exactly what it will look like yet, but I know I won't be starting from zero this time.</p>`
   }
 ];
